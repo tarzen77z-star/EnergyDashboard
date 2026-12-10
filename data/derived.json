@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:23:38.223116Z",
+ "generated_at": "2026-12-10T01:23:40.240508Z",
  "cot": {
   "source": "CFTC Socrata dataset 6dca-aqww (publicreporting.cftc.gov)",
   "report_date": "2026-12-01",
@@ -864,213 +864,213 @@
  },
  "news": [
   {
-   "title": "What underpins China's energy resilience amid global oil crisis",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PdFFCT3ZEQmQ3M3BLMXByMlhDdXZiYnAyZllmZDJ1RGlYMHpYZzR6czRzMURTWFNnWnRCS0trMDgyTTFXMGNhRHhmczIxQVp4UTAySGRjcDlOSDNEWG9HREthclo?oc=5",
-   "source": "People's Daily Online",
-   "published": "2026-12-08T00:25:00+00:00",
+   "title": "Oil prices steady as supply outlook, U.S. inventory build weigh By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOaUVEVGZZaFNoZkhRaDNmQmtPLW9MVnJidlpxXzJwTTJndEdGRmZ4WFRrUHZCNG5kNzlTenl6ZWtiRGxRLWo0Z2h5Y3VFYTNTTkNFdTFYb1Y2MWNmNHhabVd0R1pTZmMzSmlIem11dzlWaXJHSTNuMjVKZWVhSHc5cEtzLUxEdDRaOG9UekVVdFNpU3J6TjROOEYtYjRyYUc2b3ZnY002VFFyNzF3SmI1RklzUDFhRE4ta0hnUlRNbVBRclZkZ0M1VjVWQXZNOTlicmljTnFPYm5jMDgzS1VsWHZ5dy1uZnkwbUk3aHFESVhJX0RYandHMnl4VTZuTlA2S2VHOXlhU0I2UXRiRW5TUDNYRUdKZmlfSHpGWQ?oc=5",
+   "source": "Investing.com Australia",
+   "published": "2026-12-10T01:07:37+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Massachusetts gas prices fall for 11th straight week",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSjlubHdlZ3JjM25zb09hdDUwSHcyejdPVFdKUlg4UVlLazFxT2dXajVFdlE4ZHZQZ2VBMGZSQnpVdVhUZ0dqVlhoTm1iMVZsTUt1Z3h4WXczWG45QlNCU2xJckpmZEJ5SnBpU19GNjBBZ0s5YnBRVk84dVF2UUlIM2xVT2Flcmp1Z3hpOFpUUGppZWduWEx5VER6aDVwT1ltNjdZeUdfdXFPUG1TbXNONGR5eFZMY2dsdndaRXN2YzFrRXp2Y2lzSUNVd1JnVndzSjYwR1h2Y3R5SHJodXRKTFFkSTY?oc=5",
-   "source": "The Sun Chronicle",
-   "published": "2026-12-08T00:00:52+00:00",
+   "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEFaYVNEaWdOck91Z1VTTjlyOS01UW85RUxjbDYwa09TSW1WLWdzOTZNRmg2MjhoQkg4LWRJUVkzZWRrWU5oMmxieHhmRUpabmE0YkduV0xnWV9HS3pPbmJocTN1MGVmVGJmZFVfNTdhRUkxbzJSbUhQdFJqcTF0RDV2QnRNQUJqczQ4Z2pMNTEwSVVKVlhhZDBWQlBEeDlDTHpTMDl6d3hHdkdLZVBKSEE0eFNIN2M?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-10T01:03:47+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Qatar LNG Squeeze to Extend into 2029",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGsxYmJ3eUI3RVBMTGV3N0NOMUM1dmZVZ3lwNVBKdkZDSF9Hb1NIZHBOUEtjOVgwSVdOTFgzOG5Fb1pTc0hSM0p2Z0oxVy1vLU90SHZjenJyMXE1VmVSVEg2a0poUFF3NmQ1LUgyS1dYbXNzNzB5QlNTXzhhYi05U0dNZlZXRmlrMWfSAY8BQVVfeXFMT25aS09NWUY3WnVzOUhRdDVCVUVlN2RNQ3pvTVlDbmdOTlBsX3JmMVBFb0FKamMyOG03Ny1ROWZIemFsbWx3R1ROT0Y3UXA2U2daWHhVbktoRnVDX3lWdVFveTNjaXFxbUJJVktHMU5vQjJBaGRJN3ZPa3NOQTdpYndlNkp3WUhCb0tZamNyQWc?oc=5",
+   "title": "China's Crude Buying Spree May Be Short-Lived",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGdCck51QmFDbXIxYTlzSWhNTUxqYXlKTmFBYTJEZUhodzdyajZ6alB1SWl3MnpNeHJsZHliY1lodTItRzNXSHpLLWhDVWg0bXl4akJsdXo4MkFlbXlkRVR1QkZfaktJMlpJUWtoRU9RSmUwUnkzdjdGZW9LVG1rYno3RC1nY3g4SlJHRDYxbzXSAZYBQVVfeXFMTlZ0Z3l6UThPeWNWaHFuVFBCdDlnSm95T1FvTXNvdlNmcjRGeEdCM1M0dFBxTHBPdU9RZjg5S0FhWVpHcHAxR2tzdFNKMmRKMTVEdng3MUlkQl9GdzBRcG5fd1JXLThYNUV5SXkzdjFxYXRLVWhUZnp2M3g0X1BDQkhqMDFZUHVucmxJT1k2M3UwSE4wQTNR?oc=5",
    "source": "Crude Oil Prices Today | OilPrice.com",
-   "published": "2026-12-08T00:00:00+00:00",
+   "published": "2026-12-10T01:00:00+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-07T23:13:47+00:00",
+   "title": "The US economy’s changing vulnerability to oil shocks",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONExYNnlTZUhkYnJDcGxjTFVpU2JLZ2RScVhCX2pGOHhmY3ZKU0RJcERmZXNtdU9JQTdoeHp0QkcxcjduYzY0MWR3MlY2ck1MOU5lQTJTSlJObTA1MGFNRnV1WFNJZU51ckFRQUs1N244MHpkSUpGZVQzVGNjckZ1Y3hR?oc=5",
+   "source": "CEPR",
+   "published": "2026-12-10T00:48:14+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Why diesel prices are finally coming down from a historical high",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5",
+   "title": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbktQbndlMDJFYU1nS2pfbGN0dkFveUNOZTlOVVdLR0N0WmgwSlU0emhmMjBQSDhWM1pFWk85MV9SaWpjWjF3MHdDVFRDVVBqa0kxVEV0NDNTakJVS2N4WDVpa0xuOHREdG9qVWZ1ejQ3bWpaYUJsems5cmtjZHB6NFhXRmUwOXlpX093TFNIc3V6a0VyM1A2R2RJejBxeVc2WEVLckdIX240azhzOUtEVU5JeVN6akNEdUlLWWVRbzl6SUZSR1pVc24zUmw?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-10T00:27:00+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Brent falls 1.16% on December 9 as US crude stocks rise",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZU2UxeWpKNktWamQ1d1JWeVVIV183TnkyYzhoM2kzeWU3b0daXzBLLWMxVWY0cEFXRDdQTWRnVks2MlJyaVRfUW9MLUZ4ZzItYlhKVmpXdElVaTlKN2U4?oc=5",
+   "source": "Nation Thailand",
+   "published": "2026-12-10T00:22:00+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-10T00:21:09+00:00",
+   "query": "natural gas prices"
+  },
+  {
+   "title": "If wholesale electricity prices fall, your utilities bill isn't likely to follow suit",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFsaXdIaHh2a0ZXLUMtRHNPcXZmejA0SjJYQ0pjS2JFX3FvVnNEc2NxTVk4T3JQZ252Xy1pYktidW1EaXY0WXZFVGtxeEJkRmJDRGhYNDJfWmRJVHZYcW8yNnRHTTB6ZE9ZRG93WEZ6ZUU2ZnRuY0xSVU5YZTEydVJkNmhpWkNGclk3NU5CdDlLcE91WHY5YlFod0Q?oc=5",
    "source": "Marketplace.org",
-   "published": "2026-12-07T23:12:07+00:00",
+   "published": "2026-12-09T23:30:44+00:00",
+   "query": "natural gas prices"
+  },
+  {
+   "title": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjIzWjF0Q2xEdEVTUHEyU3JsNHlfU0Z2Mnc5STVhenYwYmZ2ZVgyUU8wZWpabVpMU1ZpaDNnVnlzOXIwRzA0QUpTYmZFQmF6RjVsYlpmQnNoWmI5a3daaGFwbWphMUNFOWo0YVkzZHoxZndnZkxDWXFNUkRPV0g5TzBndkFKRVAzRTFSZ0ZaR0R2UnlGLUdpOGllQVN5Ti1mMUFsTVlSNzBzT2hqeDBuZlpUbGpzZE5pZjBjeDAzSGtYY09iUy1vX01qUWpuNUdOTVRN?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-09T23:13:56+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "China Uses AI Weather Forecasts to Cut Data Center Power Costs",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFMxSl9NRVV4RmtsQjA1RmlKLWFKM2tXdXluS3pvNUctVDF2UHJVOGtLeXZiVmszMjdldHBkME9xMGgxN1poLTlWU0YzVVVUcTV2Rlo2WFF0UlFTZWJsMzJBVUtOYnhFQlpYM2tNVmFOV1hiajlKZ2c3cXN3ZWMxaDJMRmh0eV9NNDUxalFKMFROdU4tM3dxSGpnc0otdzl0elJxM0NjV25SelFHU0dr?oc=5",
+   "title": "Egypt raises fuel prices by around 10% amid global energy market pressures",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVC1XbUVaczQ4M2FGVGtPMFZiNUE1dDBMNTRqWHRHamFIdEZhYzRTdlZlcnNuNF93OTZrYVR3VDhZMmg4MVFLT1V1engwSEczVGtYZFV5dTMyNFEtYmQyVzBxTktnem9yN3J1Y3J5QmdidTlzejNycFhSR05FcXVHck9EcThKNXVVeGg0TVJjUHdIWVkzWEJBeEFTZDFfcTBMTEYxR0czUmNtaEpORkZud1NwdWtnQW45b2JtTHIxeTFpSVU?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-09T23:05:43+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "BMO picks Canadian oil winners as crude prices face tougher outlook in 2027",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYlZiQTRqOEJFMnZlQ04yTmxIa2syM0NLN0lpU2trcUFicHVMbmw5SGg2ZGtzMVNjT1FoaExqVllQZEZYckVGU2JaUlJIMjUyTF82LTAzNkNCOFZVbllxdkZ3QmwwMFl5T1pLWDA3Sjh6aGVKYUpXbWpPT2pFU2taaEl6dmF0Si05SkRZMUJYeFNxUktidG51ZlgzalFfbnhRUGZmd0N2a1pIZW9XeDR3Z3dwNC1IUjh3ejluSzdvX3BOZXBGXzRaZ3JyWXQ?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-09T23:03:46+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVVWcGg4cnNWQlRBaDl6NG96Y2hSOHZ0c2FQaUZzZjloa29xaUg1bjM2Zmw2REhwMEpnZklIU2w2RnJiWkhPNDVSaXlkdWdxT0UxOGF5YlN5bHpzai1ZTTdtQzIzbUhsaW44dGxVM3hWdHdsYUM2MFNpRWNpck8tTGdhRzQzT2JpNE5BanZsUnBtQnRCTUVDd0FlbTJDenpzeGfSAacBQVVfeXFMTTU1Wjh0Ym9acTduRE5nMDA4cTdWdW1PNlZZeVJMS1hoLXNGQlU2VHN3VWZzX0t0WmpZTG42Y210VXBZOGdRVWU5NlVCMm1uU2ZmRFpJUEJKQ2h5bTY3dy0zN25mWjFDai02VHByNlFIVXNNeWhURlVwNU81V0dDZ0FUeHE5NEQ2eTgzbmFCSExURzFsM2pJTmNaWGVKdTNOSGZDOGEzcW8?oc=5",
    "source": "Crude Oil Prices Today | OilPrice.com",
-   "published": "2026-12-07T23:00:00+00:00",
+   "published": "2026-12-09T23:00:00+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Gas prices continue to fall in northeast Wisconsin",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2RHbUlwM1JTcE1mUjZJWWtUUkQ1Z09nb01FQ2IxTW1xcEtORktZUHJyZGlXX3k1SkROOTdWTXVPQks5YV9NLTBxanNsMmIyWGJFa1RrQ0hlWXFLYkJtY0hCWWxRbTZtbUFra3RMZHhoN1NaMTF1UkRZNUhraTc5NG1Gb9IBlwFBVV95cUxNdDlubjgzZ1NWUG1LSGNNWGw3WkdzQzREcHU5NDVVTVRDTWlEdXgxUjdTSEpaRTlrR043Sk1WREdRS1FJOFcyYV80bVQxU1V5RWtEVl9tZzk5MXdPRDg3X0hkSHRPVDY2Wk81eXhNdEFvVDRaQXRQRzNXVlZ3MHR0Qy0wdTh5LWJFM0VXdTY2WEc0Q3ZwcjJv?oc=5",
-   "source": "WBAY",
-   "published": "2026-12-07T22:50:00+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Gas prices in the Gem State sit at the same average price as the nation",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3pwWDhlYmI3S3FLa2J6TW9YQ2gwNnd2QVUzRDVHU2FSbjJjQnpaMEZtZ3FZN0xpUDF3NDFPbUhBNzA2SEJfTEVOT3JTY1RkRWVSaGk0SFBHVFZibWE1aFNOencwUkhRQnYtdFpMRzZfVGg3dUxhQ0NxOUwzeV9fMEI0X3pmS1dwZDFNYXd0eUYxTTB6eWEyZlg4VTBHeWo3c1F4X3RLallNcVMw?oc=5",
-   "source": "KMVT",
-   "published": "2026-12-07T22:49:32+00:00",
-   "query": "natural gas prices"
-  },
-  {
-   "title": "Gas prices rise in Indiana as the state’s gas tax holiday ends",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGpYbW41T0V2d3N4MXRFamlWdFBmZDBISkhwcTd4MUlUUGFUR05ZYmh3TnRSbzVLUThTSFJSWnNuNXJROWduR3Y3U0lJS2tJdkJsdHVnNXEtTEk4QlNpUVBTQlR0UFdQYkY2bE5seGVkYlRPT2VVWUx2dVNsaDEwQU5SNVQzLXljbXVhVGlnbnFiN2tqbjNkbmpSNVd2NWN0NHRUbWFDVzZIRnVXdU96NdIBxAFBVV95cUxNb3QwZ2tpQVpmOW5uVnFHZjZJa3FKRGw2YlhFbWZKQVV5dmc4akliLWFibnZyUU9MU3FTUkgtd1pZZzZrcTdMcmxhN2U1QVBySkxRS0NjZG5vcGRXd1V3UDRIU2pCbWtjUmJ5dXZuVllDUXBZbDFqTlEtc2JoVHc4aEdiMmplYnpaWjBTZHAtbjN3cXk1SFhBQVoxV2VjdlhKdFJtam1hcUdZMmEycGd2Skkyc3BHSHdaMU9wN2JSUVJSdGpR?oc=5",
-   "source": "WHIO TV",
-   "published": "2026-12-07T22:34:41+00:00",
-   "query": "natural gas prices"
-  },
-  {
-   "title": "Oil prices fall nearly 2% as surplus outlook limits gains",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnZzREFLVUU2QkFWRlhzUkdCVExwOFZYUDhGRFluc19JbHpVQThmX0ozUWtSNnR3a3ZJM3M5S2x2STMyV2l2bW9rdGllaVVwUXJTRlFlQ1lmZlg5YWdHMXJnb0p5WkRHbHZLd1lWNzlnVXc1dk5Tekdta1RNZ2ZUQjQ4Z001TGlQeFlpZkdaNHpzODBncVNmQUQ1OA?oc=5",
-   "source": "Finance & Commerce",
-   "published": "2026-12-07T22:33:57+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "1 Reason I Haven’t Bought Energy Transfer and Probably Never Will",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNFpuRVZySUl6TTNOSjRXSElzaFpmM3RHbC0wRDRvMU5NX0t4S21DVC1PdEZHYVFQQlBqMGw4SEtfUm9xZjQ0d2JLeGRvU1JRZWNSejhUSUZtalM2d2hDY04zdFhfaWF1aXhDLUdrWkw4TDdBSmdWYmdDaHFJNlVlbl9kbnFEZElZOU94X3lCMmNpdHZZZWVNX1VSN0VHREJEaDJ2VVgwamVTUEphSUZXYnJ5X2lGd3ZNTEhVYnZxX3JQUlNNdXRtT1Q4bWxNUldJcVRyVlc3X2w2ZklpekZBYUs4WldMUQ?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-07T22:28:09+00:00",
+   "title": "The reality check: What 2026 taught us",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oMC1tallOcFdyMXFJSHlsdHFDUFZrVjZUVTJZME9QdVh5NWZOSlhLZU1Yc3ZSNHlhVUlxemlmWHdETGh4d3VxYmVMcU1sdGVMTllHN1lSeTJXOG9TQl9JMUhwc20wMVhfeXhjTDJqeHRmTzNDelE?oc=5",
+   "source": "Australian Energy Council",
+   "published": "2026-12-09T22:51:50+00:00",
    "query": "energy markets"
   },
   {
-   "title": "Some Holiday Cheer! Idaho Gas Prices Drop 21 Cents to Match National Average at $3.47 per Gallon",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2MxaXA1b3FwNWZkLU1OWlhBWkh5dzdvaWNMUzcxbGIzV1FqLVZoRTdURXdBb2Q4WjZWUG5DNTBSWTdaNFFGSFAzcHVGR3VXZkRNZlhuQlBCUmI4d0VKX1U4bmpUSlhnaWdXWVROc0htOUcxNVAtQi1HYXlpeFJRb3VCOWdyTTBnb3kxYnZyZHY1bE5GUXBOaFJZLU8yRTJHZ1NrS0hoMV9MTWZxbmZmd3BGV04wNTlSZDYxZ1d3b2VQZ0VhSUFIYUdXZHh0MUxYSGc?oc=5",
-   "source": "Big Country News |",
-   "published": "2026-12-07T22:23:58+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Leonardo wins new order for AW189 tapped for offshore energy sector",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTVtVnpYWFhxWkxsQ0JxRzlZYUh5cFhIMjRwZ2NPQWJ3ZlBwZXVrWHdQOEpCUDVnUE10UnRjQXd4Z0NpY2tfMFVwVjZTcUw1SVpvOHF3dVJGaHpBU01tRnFvWHc1cWQ1S3c0RjViTm9aeEswSVRMdks1OEx2WUppNG1POFZiazduN0h0di1zTzlfc1hTMUhMcHRmbU9LNnc0?oc=5",
-   "source": "Asian Aviation",
-   "published": "2026-12-07T22:19:42+00:00",
-   "query": "energy markets"
-  },
-  {
-   "title": "TECO to stop burning coal, will remove Apollo Beach smokestack",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekkxdzF2UzdCTmQ2U3NBaVpPR0lKTm1TdWU5bkJxdVZ1WjBTckZHODkxZmx5a1g4Y2QwOTI3RHpZVHo5NDNLU1ZIY1NCaWVXUUpsdm9fdlVjQUsyeXpfY3VBYlBIRjFaWmtpYWtMZThZMzJ0aDFoS2VyVm1UOFJ2Ri1jTTZqQ3NQcXY0UHRZNTlOQ1AwNGxtblRmeHBCcVp3eHE1aG9WNUtFRTNweXc?oc=5",
-   "source": "Tampa Bay Times",
-   "published": "2026-12-07T22:18:25+00:00",
+   "title": "2027 energy forecast: Lower gas prices, higher electricity rates",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVRJVU11dDlubEdTeDgzajhaWVhCcFZ3V0QxLXd4aXJTeGtMMzRmR084MEpFQTd0aEQ2QW1LaU90QkVOSmJmOFZ5cl9GRm4xY3h5bnNVUUE4QzZrbTQxOWk5R1c3Y3VXVk01V3JJeHNMLXltdHM4dUx6R0o1MkNzTmhqWFJCTmJmckdGZnlSZmlKZTJGRE9TdGtfejY4dFhYaUxpazBxcll6eHcxYmc?oc=5",
+   "source": "northshoreweekly.com",
+   "published": "2026-12-09T22:19:24+00:00",
    "query": "natural gas prices"
   },
   {
-   "title": "Grain Prices Fall as Soybean Oil Slumps and Cattle Rebound",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RzdUQwazN4RURYZlhRb3J5YmtURUNKMmxRaWxXcEhYam5JYjRtTjMyOE5OS2VjRy1rY1oxc0RRVmZjMjJFdUpEMEhHTXpCbHdYQUMyNkxpOU5pemczTFNSMjdFT19NRXlUeHgyS243ODZJNEtzQkg2U0hqbkRhc0NDQ3NKakdFQnBHeW83M0l6VVh2bi1Eb2JnLVlYSF9LcHU1SzBub0Rzck45bmo0NDdtS2pBZw?oc=5",
-   "source": "AgroLatam",
-   "published": "2026-12-07T22:14:10+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Physical Natural Gas Prices Recover as Bargain Hunting, LNG Strength Lend Support",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1ZxaWtXSERLYm5Bc2V5NjgyRFRraWVUVHVucFBLc1RLd3ZVUmNwbWlnMDBtb3hJLVUzYU52WVpaUDBYdzRxZ2dGekFRSXdHSDZ0NHdqekRqRmFLRDNDbnFQQ05uVDQwOWxNYzB0c2x3Nm1RU2pHNTVGcmdQNWY5bTJfeFVSQlk1UDdIZ0laSG1kWGszZmtXV25EVGxvZURwRFJTQTg3VXp3YTJ0VEtiMTVRLVE?oc=5",
+   "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
    "source": "Natural Gas Intelligence",
-   "published": "2026-12-07T22:12:50+00:00",
+   "published": "2026-12-09T22:09:28+00:00",
    "query": "natural gas prices"
   },
   {
-   "title": "Laser Uranium Enrichment Gets Its First Commercial License",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmRmb1lkcmVvVE1HZWlfdmY3MUsyUG0weEEtNnRMMWkwYWMwby1pdWdtajYzMS1Fa3RGbVlrcjhJOWpQallzT0JvQTl3bThISFpCa0hZMS1WeVV5Y2xOQ1I2TDN5UFYwWUFza1pObTE2U0V2R2lVd1ljcEp3QTRHaU5RZVJSR2ZISmNWQW9zcmVvSlA4UjNyODRoci11bktGM2pWWGxaUUZ1UdIBrwFBVV95cUxOamt5UWhkZzVHUDlaMTZLalZYa1RpeU80Y01oeEs0ZjcyajA3MG1iS0ZLMG4xQy16QkVoS3JNNzRxcHF3bHRiVmpTb2NrYVdnZlp4enM2eVJLWHV1SFFiTXR5dWQtam5aZjJTN2VvVklXWHlidFdBQk5nUXFOTkRVUGhyUnJXSkFTRFdnTTBDaTFEWGFXUW8xZW4yRElDWGdzanhhVEVRdURzZ2I1VEo0?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "published": "2026-12-07T22:00:00+00:00",
+   "title": "Nat-Gas Prices Push Higher as US Weather Forecasts Cool",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORllfbVh2N3hiRlBtYlBUd2IzRk5oQUZnbG95OTBFUnIyWDFSaGRTbmlZN2JzX0FuRVRsVEtsb0dQRGV4UTZRV0kzWVdqWjVrTGpJSUMySWxvR05YUF95YUVkcXhYeUNnb2JLMWJEWlJienpMdkxtWllYbTdaMjUxZERrUk96TFA4UmxqSg?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-09T22:09:00+00:00",
    "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Natural Gas Price Forecast: Breakout Attempt Targets $4.38",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkdkS1BuVEFUbEFsWlZDTEN6ZWpnS1pSdElhYVBrb1VMN1Y0dGw5Q2tOeVh4ZW5RejF2Y3JiY3JMck1JYmFSQ3prVG9RelJUV2Exbl8yX0dVY1N6Znc4RlRxa1VnTUNvSW1ySENHNlBNYkJjT3VFb1VjMkZfaHkxeEgtZWw1OEtwQlo4Q0djdmhESlUtZUs3d0FrMHpidUo2Sm9YeTNjZXUyTkU?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-09T22:02:46+00:00",
+   "query": "natural gas prices"
+  },
+  {
+   "title": "Bonterra Energy Corp (TSX:BNE) Presents Its Position In Energy Markets",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHJ1TE1DU1ViRFNOVDFLUUlBN1ByN3NweWIzeUduYXllZ3FmVVVsUmhMLTNUcnhrRmZsaHVBVmtHUllicVNMWFRWRFRvS3JJTlNtc1JTdFFFSHN4QjhiQ3Bfa25xZ3dzZXlFTlUwU2E4ODMyeTVZSGtwZ05xeHJpamxUTDhYbmZTYnJ3TEtwcGJIZ29xOWdmTkQ0YWN5V0xGMXBfcjBFWTJyVjlrTTVR?oc=5",
+   "source": "Kalkine Media",
+   "published": "2026-12-09T22:02:00+00:00",
+   "query": "energy markets"
   },
   {
    "title": "Energy & Utilities Roundup: Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XcVp3WXBPcFJpVlJBajFHLXdiNkV0ODllU2ltWC1RYWpLTWJDaHFqZFRmUncyUE9ySzM2dWdEVmNDbnAyelpyMnZqdC1lcFRMUldfSU9MbGFDNVZoclBwQkk4b09SUThYUEhxdjFhVVdFU2dyMDlxWVQyV2M5djg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uMTkxbDNPRnN3allnMllvQ2VUS0loQlNEeXFCMzZEaGRRY1I5c0o2SnJjUnlBQkFFZnpGek16U3pYTUFIeEo2ZWppd0VXT2Q4WTJ4clQyWXJIbWZkX254azNobGpPY0p2VnlYUXk4eWlvMlBYN0xnMUtHNUt6WUk?oc=5",
    "source": "WSJ",
-   "published": "2026-12-07T21:59:00+00:00",
+   "published": "2026-12-09T21:56:00+00:00",
    "query": "energy markets"
   },
   {
-   "title": "Risk-Off Sentiment in Asset Markets Pressures Crude Oil Prices",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1Ydy14Z1FaNENaWjdhdUhIbFhlVDEtcTFLdDh6OVVnM1JTcDk0M2t1bGw5bXlGNW5Mc3RIdi0xb0RDdEJMaWJ4X092aGpzejU4NWJjSnRTMEF5WUhHdnZXazZrWkF3d1VMWkF5Q0hVMnFrcFFLOE5pRnRubXRlVFVra3pFVkhEQXhmT2RkZ2I?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-07T21:55:00+00:00",
+   "title": "Cushing hub continues decline in oil inventory",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGpwaG0zSEQ5WWdzNlZzTENlZ0dNYzlSN3Z0WWVSZjNPdUVKNXphazQwWjhxeGRvT1ZiNmE1aUg0NE1YVFlPNmYxeUc3MFlsc0dRTjhDaXFTYk5SQzZqNENwVWY3QWdlc1QycGR4RncxV1Yya1ZycmdIbjFpTmJIN1pveUYxSlBF?oc=5",
+   "source": "Oklahoma Energy Today",
+   "published": "2026-12-09T21:47:17+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Warm US Weather Knocks Nat-Gas Prices Lower",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzNFdUstRHlzazVYekpWeHJLLWd5dmpxTW03UDl5YmJfQkNHd3kxUTN6MmhyT1pJTWFsNWs3LWNmdi1yLXY3Yk9rUFBlR3FJS3NncTI2WEduNk52b05RV2tZV3NUMzdyUGgxQjNPaWhGVzM1cnZzM3pJQzhXS3ZDZw?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-07T21:55:00+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Trump's Economic Approval Rises as Farmers Look for Fuel Cost Relief",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG9uS1k5YUk1dXZsUGh4VkUtZXVzSWFvRE5ibGd2dy0yZ1dHMjVMRGU3Y0dPdk9Qd1B2Y2JCNVoxVWJCZkdTYjJWZHVhRE5MbzNLUHpJdEJDYlBnWjJwSUxudEJUTExFRkJrOHJXWC1yRWExOHBaR2NUR2xxam5Ea1pjN0VleE1YZDNURmdTLWVvaV9UTlVXRFBvd0pSX1k4RFBaQ2N3?oc=5",
-   "source": "AgroLatam",
-   "published": "2026-12-07T21:44:08+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "COP31: With no deal, energy markets must find their signals elsewhere",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ISHJhaUUyWXBGSUZNa3NjczFZY3lzd1lhaWdUMG5yRDRHazZiZmU3QVJCYV9aT0hobjczNnFvYXBBM1lCRDRuZ2JZQkhYQkxTU0FRU3QtVW5rZjM5UENfUVI2Wm1GeUE?oc=5",
-   "source": "Rystad Energy",
-   "published": "2026-12-07T21:42:57+00:00",
-   "query": "energy markets"
-  },
-  {
-   "title": "Florida gas prices edging up after dipping near $3 a gallon",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1VhRFBHN0pDVWRWSGQ5OUFZSUlwa044TEJYZXVqcDBsRjdNcFlMNHp5bEIyN3F1RWkzR1lLTTJQVEJHYjV1X2d6WFFDT0dsVTJZNmRsMHVrS0VjaHpETHhwSEtHQno3Y0E5QjlOemNCdUhVMEZOdXEwdE1aSi03cnFkbVlxQ1l2bUJ4UDBaRVRXYnRhN2ZvdUZGMHN3OWI0?oc=5",
-   "source": "Sun Sentinel",
-   "published": "2026-12-07T21:42:34+00:00",
-   "query": "natural gas prices"
-  },
-  {
-   "title": "Depleted Onshore Inventories Expose Oil to Simmering Geopolitical Turmoil",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOajhSRk5LellMVllrdDFFMTNReFRxQ3NUTlpDVFpTQkQtY2otdmx0UTdPVXRBaF95QUdwekQ2X3IzV29CQ1dpQXlHeXlmV1NZdV95ZWgyd3A3dnFqa1Zwa09zY0Y1OG1iNE5UcGdSQVJndkNHVE9vMkZaLW5VVHcxREZsQ1RyZENmanBKc1NSU181YTVpT1hLakVyNHJkU2Nz?oc=5",
-   "source": "Hart Energy",
-   "published": "2026-12-07T21:36:23+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Oil-Dri Q1 revenue rises on prices increases, product mix",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMEJnazZOOWNvRWlDeUpwT2xwRDMzN291Y1JyaURTcnByUG1UNnpaaGtENUgxTnRiUXlnbW5Gc0txdEpDLWNhczdPUFcyWlVwVFRFNVVjZ2FuMU1ta3VXN1ZnU2huMEowY1Jmb1I1NUtvb1dITi1LQ1MxUmdQbV91bW1maU1RZ1d6MEM3WTR5QkFSQy1QMnM5cTJGUDEwM21yZjhOS3lUVkE2cmRGWUVsMmJSN245Mnk5M19DeXFwNS00a0lW?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-07T21:16:49+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "DAILY OIL PRICE: December 7, 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XcFJzUFRzTk9Lenh6N200a016d0JKMWFQbVh3aXpYVDJIdi1xeTN0ci1KaHltZk5MU3dVVVJVcHo2cGx0ZFpQb1RCOTA1bUN3bzVhcHZhaVpDT3plNVhGUXluWVN1LVV4dXNuNUlvQ2Z2QQ?oc=5",
-   "source": "Odessa American",
-   "published": "2026-12-07T21:09:40+00:00",
-   "query": "oil prices OR OPEC"
-  },
-  {
-   "title": "Oil Falls as Supply Recovery Outweighs Attacks",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTh2eGZENGVFSktoZ1ZmUFJfNUxtZUp4NllCdVZBbVNadlVQcnNZNXNTRTB1M2wwbXI5V0ZfZF84Vmx2YU55VEtGYXB5eGJoRWItaEd6V0toX3VLN3FvaF9EZWZQNzJON0lPdkRYWm5IWE95dmFwaVJpUkxybVRBRXFhOXppSFNHYjBfVmI2RWx2M05hbmIyTHl1YTljV29FQV9HMkgzd2Ffd1FE?oc=5",
+   "title": "Oil Steadies in Light Trading",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVU4xaWRiWUljenh5cUxyb3ZNczl1V1hxWDlVcjFBWTFzU1Bja0tsXzR3VGpCSzNpTlZlMndvcmp3cnRSNWhuMFlZV3hBemhlZGJ1XzA1SVJOZHVIeFpZXzhzcWZOYTJjNm1Ra3k4eWRRcDlRQXI2VmJxTW5RTXRhMV9tOVBESVhSYV95ajRTQjNwWFlaVEE?oc=5",
    "source": "Rigzone",
-   "published": "2026-12-07T20:52:00+00:00",
+   "published": "2026-12-09T21:24:00+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "BKV Taps Eagle Ford Liquids to Fuel Natural Gas-Fired Power Ambitions",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUotcU9oOTdqbGxlNjNfbnhLT245bWdQTGtHaTlMbFZtYjgtbWhDcTFfYTB6WEw1Z2UzLVJ2QW9fMnp1WXQwRXBEbm9SX1owRzk2aVAzOWROemp5eUg2ei1vRnUyZVlmTDV1WXdXNXNCcVNIN3hWZWlmZ3NOYlo3YXNCYnVCWm5YREdNajJsNFdDNEZrb1AzeGJ2a0NPWWZ5VmFqd2xHbDloY1U?oc=5",
-   "source": "Natural Gas Intelligence",
-   "published": "2026-12-07T20:34:57+00:00",
+   "title": "U.S. oil inventories rose nearly twice as much as forecast — will global prices fall?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXphVGZabUpVbjhRb3JTbm0ySXBOSXpBSy1fMkV4T25BUldNd0JBeGZTNVR6TXRmLUxxV3VMdnE1UW9WVlRJTmd0cHZMVmZ3U1F3SGZXWlNxQUxFQndJVHZoRTBCem5EQ1VKMm9Fb3lteFVqVHdiT2ppOVFQSUlQTHhMLW1rNDV0MS1fX1MtSGZxQ2drMjd0a0VDbk8wbE1EeG0xa3pn0gGkAUFVX3lxTFBYdXNqaU1xcmxoUjlieGxMdzBoc3NVdnpuclBCcEUzSy16aVp1OU5Pb09JWlZidHdHS1BMMEUwUlNxVzhBM1diRF9KOFp1M1BvTHBlRzh4SHN5MzIyYm83eGJrbWRfRkQwNEdIVC1PTTEyNUNQT0xVYk9LZ0s5SWlWdFNEWjR2a3ljbVVsazNQeGlKQWVvT2cwUWg0T1NLR3hYYVhR?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "published": "2026-12-09T21:19:52+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Gas prices continue dropping across the Tri-States",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGQzbGlHRTB3M3B3Q1VuaEJ1LWhLYnJuWkw2TGotTnFSdU5OVm9Zc3V4WWtuRzh5OHlqakJ0RXMwdjJaNHJCWUM5XzdiRmY0MkNJZkdId2ZjUXFydURzdWpZa1J4SVdXVTJrWGV5eU9pWmVZbG5QN3JJMVRkcnFMRGF3ZGlSYmlULXVPbUJxR2c5M1VaWTg2SF9tMkNjOGhlZUpqclFTVEpTejN2dmVLOEc5RGJNQXpJNlhCV2ZldlZsMm1heUFLWHdYWmQ?oc=5",
+   "source": "KTVO",
+   "published": "2026-12-09T21:01:00+00:00",
    "query": "natural gas prices"
   },
   {
-   "title": "Lower pump prices offer relief to Michigan drivers and Detroit nonprofits, but Middle East tensions threaten further increases. See link below ⬇️\n\n📸 Supplied by DBG",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY2hENFpkNnZ5YWR2bF9UZmx1XzhqcVRhblJJenAySExWT01mdmNya0Ezc29LNUYwYkZuZWpmRTRPRG9kZWI4ZTlGU3Y4M0lVc0Jnd0tPMHhfN2dmX3BQQXB3TEFBUVZrelVSOHBDX00taGQtemJZdWtMdFg3cmFPajZXcGtWWEs0TEd0U29sem1TeXZZenB2UXN4c1hLaXN0SVhmSkJmbnNrUnNaZlpHeUxXVHZlSmJZTWpiSTdyT3hPVE5MTkU0YUpHYkxabmx6U0dGZF90WFZscExZNDJYSw?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-07T20:30:14+00:00",
+   "title": "Iraq's Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzBoR0NOWVViVGlGM0VVOEdzck5TeVc4c3pFbi16LWRTUGU5TXhXSnZwQklzamZ4V1pSZmswdHk0ankyOW1xQVpEa2VvVngyclJJZDQyTzhYZElTVERfZ3VxVlQtSVNzQXl5UlB2dHNvcnNhUG05Z01MUDBBbTRSMEptaS1WVGQ4REpFM3A3U3BTOWR0TzBmc1Vxd1dHR01tdHNqR1BKNDZKR0dKeHfSAbMBQVVfeXFMTTZ6cUNEWkR4dmhxUWMtUTYyVEZjdXAtSWFLbFFLcko3U0lZb09nVUFYS1dJRldzdUNPdFhpT2RpRUV4czFmWmFVa2ZVcG9ydXhiei02Q1Nvd0NUT2x6emxVenlib0U5SUdzeF9mYmdGbTdNR2daOTRNUUVVR0piRzl6c2JqQnFTeVFGd3czMDFvRjVWenpsckJtNjljUUUxdHU2aW42OUtVczlzUVBRYzBwbGs?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-09T21:00:00+00:00",
    "query": "oil prices OR OPEC"
   },
   {
-   "title": "Oil Prices Fall 1.2% as Supply Glut Outlook Offsets Middle East Risks",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUxiU0lWWU84MFRkNjR3b2RfWTAxXzdTOUpqLWUtbEc3TklXMTVsLVdjUVd2RTlITE1JeWMxRWpwcktJRk91UlRkVXNvZWhyLWNKakJ1eENXY1dGUDRReThvWk1GZXdCQklRR3FEOEc1ZEFuR3EyRW9FaXNha2U2bXVLeUZONVduY0twVnVHVmVjelRDVzJsR09HaFRldEE?oc=5",
-   "source": "Realnews Magazine",
-   "published": "2026-12-07T20:28:12+00:00",
+   "title": "Oil Prices Dip On Gulf Countries’ Exports, Global Supply Surge",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYVNWczBIWTZfVF9sVmJjQ2dGNEhMc0xabDFBSFBwcGRFSWZLblBwYkxmUXRqZ2JpQUFDVzl2bXBBSk5KX2FuT3V1VVg4ZVl2aVBHU3N2NldwM3dib0FKQm8xcGk5d1RocVJnaTEtUHZTU0RGeUtvVkhxLXhLY1JHUkVGdVA1dlRWNTM3a2NFeDQ?oc=5",
+   "source": "MarketForces Africa",
+   "published": "2026-12-09T20:57:03+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlRnUzNERTl3UHNzZ3Q2eE8wMkZ5S0kzX0hfbHpYb2hMMVpQN3VxVjRTNHcxRXhEOVpBbGVlY3lDR3gwYVRoZDFnTlVfLVpJLTZtVlR5WVVXUEV6eWZjNG1DSlNwWE9Ibld4VmEyUG00bExvZEJZdjZoVWhPYzBaX3ZMQ0JpMktXM2c?oc=5",
+   "source": "Caspian Post",
+   "published": "2026-12-09T20:45:11+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Oil settles $1 lower on hefty US crude stock build",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-09T20:29:49+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVTNYSHFfakt3ZXFTRjI0RXNndWJ1d1ZpNWlpU3RObVNoZWljSzY1TXNkMVVRbmFTVmlKQ2ZRWjM2S1pRRlVjVVdMYWRkVlFMWUdhX0YyU3hWOUxuS203Y1hGZjNqV3h4V1VXSEtHM2pTNDZrbmlFRlliT1RDSXJqU2M2bDJSSHlQSkV1c1RjcXlYTkoxNVpoQnU3ZVlTb0s3a29QVGc3a29MZl9kN0JaSlFR?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-09T20:22:12+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Transportadora de Gas del Sur S.A. Approved Reference Prices and Sales Policy for Related Parties",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnNZNkJJNWkzc2JOeTVGUEhid2VvSVhZSEw0S0JvRm1RSEp0UFVRbmxsR1U4bUxfc1pnXzB3MnItdnFaUDlweThTT19FdF8teWJTVl8yQlpEWmplQWhEc2U0Z2FUNFZ2ZEw1QWptM0NOam9palU4U3ZzSkpiQW1RMkwxTWNDbG1KZVN0VDRWRG1YRktORk9ZT3pRLUw1SHpHSnZxQU94bTNXZVdHdm5YUXcxeFdidw?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-09T20:21:00+00:00",
+   "query": "oil prices OR OPEC"
+  },
+  {
+   "title": "Oil falls on larger-than-expected build in US crude stockpiles",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVTa0dOZllxS3JtWURuOXBFbW1HNDNUN3l0aW9uWHp2SXFkYVI1VjNCb3kwOWhRRnNTenNoUXFvZ0IxdkZ4VXJpdnVvZ2NsZThvT2o3MjZ5bTJpVjM1RHZvSmZzV3ZHREZ0UWsyX3l0Njh6dGxyT0xZbTk5VVFOVDVudVA1MUgxX1JpT2hPcllWLUhZWHQ1MFR2WmRRdw?oc=5",
+   "source": "The Spokesman-Review",
+   "published": "2026-12-09T20:01:08+00:00",
    "query": "oil prices OR OPEC"
   }
  ],
